@@ -23,7 +23,7 @@ Anhand des tickets "provide runtime jars to acces ms-COM-api":https://github.com
 
 # issue "695":https://github.com/metasfresh/metasfresh/issues/695 definiert
 # und die Implementierung als patch-branch committet
-!{width: 30%}commit.PNG!
+!{width: 30%}https://github.com/klst-com/metasfresh/wiki/images/commit.PNG(commit)!
 # anschliessend einen "pull request":https://github.com/metasfresh/metasfresh/pulls von "homebeaver/metasfresh" zu "metasfresh/metasfresh" erstellt
 # ob der patch/"pull request" in das metasfresh-repo aufgenommen wird hängt von metas ab
 # PS: metas hat diesen pull abgelehnt
