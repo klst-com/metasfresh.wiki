@@ -12,6 +12,8 @@
 
 {{{Code}}}
 
+* no syntaxhighliting:
+
 {{{
 #!sql
 SELECT c.isactive,c.name,c.countrycode,u.countrycode,u.countryname
@@ -29,9 +31,12 @@ HR
 
 ----
 
+Wikis can display PNG, JPEG, or GIF images.
+* no .svg
+
 == Datenmodell ==
 
-Das Datenmodell ([[images/adempiere-ort.svg | svg-Ansicht ]] , [[http://globalqss.com/idempiere/2.1_20141110/schemaspy/CountryEtc/tables/c_region.html | idempiere-schemaspy ]]) ist einfach:
+Das Datenmodell ([[images/adempiere-ort.PNG | PNG-Ansicht ]] , [[http://globalqss.com/idempiere/2.1_20141110/schemaspy/CountryEtc/tables/c_region.html | idempiere-schemaspy ]]) ist einfach:
 * ein Land beseht aus mehreren Regionen, diese Relation ist optional (Länder ohne Regionen)
 * in einer Region gibt es mehere Orte (City)
 * ein Ort hat die Attribute
