@@ -1,0 +1,11 @@
+h1. was wird übersetzt?
+
+Diese Frage ist bereits auf der "de_DE_Metrik-Seite":http://wiki.idempiere.org/de/De_DE_Metrik beantwortet.
+
+h1. wie wird es installiert?
+
+Das steht unter "Deutsche Sprache installieren":http://wiki.idempiere.org/de/Deutsche_Sprache_installieren
+
+h2. "Sprache":Sprache einstellen
+
+h2. "Orte":Orte und "Adressen":Adressen

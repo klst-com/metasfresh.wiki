@@ -1,0 +1,108 @@
+<<toc>>
+
+= Orte =
+
+Geografische (?) Begriffe werden durch drei Entitäten [[Orte#!datenmodell|modelliert]] und in einem Fenster mit drei Reitern verwaltet: 
+[[http://wiki.idempiere.org/de/Land,_Region,_Ort_%28Fenster_ID-122%29 | Land, Region, Ort]].
+
+In [[http://wiki.idempiere.org/de/Standort_%28Fenster_ID-121%29 | Standort-Adressen ]] ([[http://wiki.idempiere.org/en/Location_%28Window_ID-121%29 | Location]]) werden die Orte verwendet.
+
+== Datenmodell ==
+
+Das Datenmodell ([[images/adempiere-ort.svg | svg-Ansicht ]] , [[http://globalqss.com/idempiere/2.1_20141110/schemaspy/CountryEtc/tables/c_region.html | idempiere-schemaspy ]]) ist einfach:
+* ein Land beseht aus mehreren Regionen, diese Relation ist optional (Länder ohne Regionen)
+* in einer Region gibt es mehere Orte (City)
+* ein Ort hat die Attribute
+** {{{postal}}} (PLZ)
+** {{{areacode}}} (tel.Vorwahl)
+** {{{locode}}} [[http://www.unece.org/cefact/locode/service/main.htm]]
+** {{{coordinates}}}
+* auf Orte, Regionen, Länder verweisen Adressen
+
+Wie bei vielen Modellen, spiegelt das Modell nicht ganz die Realität wieder, zumal hier geografische (Koordinaten) und (wirtschfts-)politische Eigenschaften (PLZ) gemischt werden. Daraus ergeben sich kleinere Probleme:
+* Sondergebiete, z.B. Kleinwalsertal gehört politisch zu Österreich, postalisch zu Deutschland
+* [[http://de.wikipedia.org/wiki/Liste_der_Exklaven_und_Enklaven | dt.Exklave ]] in der Schweiz: Büsingen  
+und größere Probleme:
+* Postleitzahlen können regionübergreifend, ja sogar länderübergreifend sein (Kleinwalsertal)
+* deutsche Städte haben oft mehr als eine Postleitzahl, tel.Vorwahl
+* und umgekehrt eine Vorwahl gilt oft nicht nur für eine Stadt
+
+{{images/adempiere-ort.PNG}}
+
+== länderspezifische Einstellungen ==
+Für Ortsangaben ([[Adressen |Postanschrift/Adressen]]) gelten je nach Land [[http://de.wikipedia.org/wiki/Postanschrift#Weblinks | andere Regeln]]. iDempiere nimmt für sich nicht in Anspruch, diese [[http://www.deutschepost.de/de/b/briefumschlag-richtig-beschriften.html |Regeln]] korrekt definiert zu haben. 
+Diese Regeln werden im Objekt Land definiert und sind so für DE voreingestellt:
+* die Regionen in DE heißen Bundesländer
+* es gibt verschiedene Adressierungsformate
+** **D-53225 Bonn** aus dem Ausland
+** **53225 Bonn** aus dem Inland (local)
+* es gibt keine Formatvorgabe für die PLZ und und es sind zwei PLZ möglich.
+** das Format sollte auf {{{00000}}} eingestellt werden. Die zweite PLZ sollte deaktiviert werden.
+* es gibt keine Formatvorgabe für Telefonnummern und keine für Kontoverbindungen, dabei gibt es seit SEPA ein eindeutiges Format
+* "Allow cities out of List" muss aktiviert sein, da es keine Initialbefüllung für  [[Orte#!ort | Orte]] gibt
+* zum PLZ-Suchdienst, siehe ...
+
+{{images/Country-DE.PNG}}
+
+== initale Befüllung ==
+=== Länder ===
+iDempiere kommt mit 246 aktiven Landobjekten. Die [[http://www.unece.org/cefact/locode/welcome.html | unece.org (Stand Jun-2016)]] listet 249 Länder. Die Differenz erklärt sich aus der [[https://de.wikipedia.org/wiki/ISO_3166-2:AN | Auflösung der Niederländischen Antillen]].
+
+Ich habe die unece Daten mit denen im iDempiere verglichen. Es gibt ein paar Abweichungen in der Benennung. Wer will, kann sie angleichen:
+{{{
+#!sql
+SELECT c.isactive,c.name,c.countrycode,u.countrycode,u.countryname
+  FROM c_country c
+  FULL JOIN unece.iso_countrycode u ON c.countrycode=u.countrycode
+WHERE c.countrycode IS NULL 
+   OR u.countrycode IS NULL
+   OR c.name<>u.countryname
+ORDER BY 2
+}}}
+
+Die Formate der deutschen PLZ sind bekannt : "00000". Sie sind aber nicht definiert. 
+
+Wo erfährt man [[http://api.geonames.org/postalCodeCountryInfo?&username=demo&style=full | das PLZ Format für Andorra ("AD100" bis "AD700")]]?
+
+Neben unece ist [[http://www.geonames.org/ | geonames.org]] eine weitere Quelle zum Bezug von Daten für die initiale Befüllung, siehe [[Orte#!geonamesorg | unten]].
+
+=== Ländergruppen ===
+Neuerdings gibt es diese Entität. Damit kann man beispielsweise die EU modellieren, siehe [[Orte#!download | Download ]] 
+
+=== Regionen ===
+* iDempiere : 357 aus 10 Ländern, darunter die 16 Bundesländer, Nicht im jedem Land gibt es Regionen.
+* unece : 4538 / 194 Länder
+
+Es ist nicht so entscheidend, dass nicht alle Regionen in der iDempiere-DB vorhanden sind, da ein Unternehmen nur zur einigen Ländern Beziehungen pflegt. Die Staaten der USA, und die russischen Regionen sind eingepflegt. Von den EU-Staaten gibt es nur Regionen für DE und Spanien.
+
+==== Bundesländer ====
+Es ist zwar nicht falsch, dass {{{name}}} mit "Bayern" und die {{{description}}} leer ist. Aber wenn man schon auf [[http://de.wikipedia.org/wiki/ISO_3166#ISO_3166-1|ISO 3166-1]] verweist, dann kann auch bei den Regionen die [[http://de.wikipedia.org/wiki/ISO_3166-2:DE| ISO_3166-2 Codierung]] "BY" verwenden und in {{{description}}} "Bayern" eintragen werden.
+
+So kann man den kleinen Mangel beheben:
+{{{
+#!sql
+UPDATE c_region r 
+SET description = ( SELECT SUCode FROM unece.subdivisioncode  q  where countrycode='DE' and r.name= q.SUName)
+WHERE r.c_country_id = 101 
+
+UPDATE c_region r 
+SET name = ( SELECT SUCode FROM unece.subdivisioncode  q  where countrycode='DE' and r.name= q.SUName)
+WHERE r.c_country_id = 101 
+
+UPDATE c_region r 
+SET description = ( SELECT SUName FROM unece.subdivisioncode  q  where countrycode='DE' and r.name= q.SUCode)
+WHERE r.c_country_id = 101
+}}} 
+=== Ort ===
+In iDempiere gibt es initial nur einen Ort, die US-Stadt "Monroe". Das ist für den Aufbau eines Kundenadressliste zu wenig. Wie viele Ort braucht der Mensch? - ein iDempiere-Mandant in Deutschland? Und woher die Daten beziehen? Welche Granularität sollen die Orte haben? Ein kleines Unternehmen aus Norddeutschland braucht andere Befüllung als eine Firma im Dreiländereck D/F/CH.
+
+=== Datenquellen ===
+
+Die diversen Quellen sind in [[Orte-Datenquellen | Datenquellen]] beschrieben
+
+= Download =
+Genug geschrieben. Wer will, kann 
+[[https://bitbucket.org/eugenh/idempiere/downloads/c_city.zip | hier (postgers)]] die Datensätze für ca. 250 DE-Städte und die Länder der EU runterladen.
+Es sind Zuordnungen zu Regionen, Koordinaten, der {{{locode}}} und (eine) Postleitzahl vorhanden (keine  {{{areacode}}}).
+* [[https://bitbucket.org/eugenh/idempiere/downloads/DE-cities.zip | DE-cities als PackIn-package]]
+* [[https://bitbucket.org/eugenh/de.mpiere/downloads/EU.zip | EU Länder als PackIn-package]]
