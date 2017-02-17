@@ -1,3 +1,7 @@
+<<toc>>
+
+= MediaWiki =
+
 = Mylyn =
 * der Wiki-editor unterstützt [http://de.wikipedia.org/wiki/Markdown Markdown (*.md)] nicht, mit *.mediawiki kein Problem. Siehe [http://wiki.eclipse.org/Mylyn_FAQ#What_wiki_markup_languages_does_WikiText_support.3F What wiki markup languages does WikiText support?]
 
@@ -23,4 +27,17 @@ andere Auszeichnungssprachen:
 |-
 |}
 
-[[images/adempiere-ort.PNG | PNG-Ansicht ]]
+= Test =
+
+https://help.github.com/articles/adding-images-to-wikis/
+
+== images ==
+
+[[images/BahnBilder.gif | animated-gif ]]
+
+
+
+* links to image in other github repo: [[https://github.com/klst-com/metasfresh/blob/master/de.metas.endcustomer.mf15/de.metas.endcustomer.mf15.swingui/src/main/resources/misc/favicon_64.png|alt=möhre]]
+
+# n1
+# n2
