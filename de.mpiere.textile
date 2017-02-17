@@ -9,3 +9,22 @@ Das steht unter "Deutsche Sprache installieren":http://wiki.idempiere.org/de/Deu
 h2. "Sprache":Sprache einstellen
 
 h2. "Orte":Orte und "Adressen":Adressen
+
+
+<pre><code class="java">
+	@Bean
+	public Adempiere adempiere()
+	{
+		final IHouseKeepingBL houseKeepingRegistry = Services.get(IHouseKeepingBL.class);
+		houseKeepingRegistry.registerStartupHouseKeepingTask(new SignDatabaseBuildHouseKeepingTask());
+		houseKeepingRegistry.registerStartupHouseKeepingTask(new SequenceCheckHouseKeepingTask());
+		houseKeepingRegistry.registerStartupHouseKeepingTask(new RoleAccessUpdateHouseKeepingTask());
+		houseKeepingRegistry.registerStartupHouseKeepingTask(new MissingTranslationHouseKeepingTask());
+
+		final Adempiere adempiere = Env.getSingleAdempiereInstance();
+		adempiere.setApplicationContext(applicationContext);
+		adempiere.startup(RunMode.BACKEND);
+		return adempiere;
+	}
+
+</code></pre>

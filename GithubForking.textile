@@ -14,3 +14,20 @@ h1. forking Strategie
 !{width: 50%}https://camo.githubusercontent.com/fdf3ca7dc54cce834c2ee25a245d6e0bec66efb9/687474703a2f2f6a6c6f72642e75732f6769742d69742f6173736574732f696d67732f636c6f6e652e706e67!
 
 "link: fork-and-clone-an-open-source-repository":https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Save-your-Code-Revisions-Forever-with-Git#fork-and-clone-an-open-source-repository
+
+h1. patch workflow
+
+Anhand des tickets "provide runtime jars to acces ms-COM-api":https://github.com/metasfresh/metasfresh/issues/695 zeige ich wie ein patch workflow aussieht
+* die gewünschte Änderung habe ich im "forum":https://forum.metasfresh.org/t/schnittstellt-zu-ms-com-excel-outlook-via-groovy/98 beschrieben
+* da von metas-Seite kein ticket eröffnet wurde, habe ich 
+
+# issue "695":https://github.com/metasfresh/metasfresh/issues/695 definiert
+# und die Implementierung als patch-branch committet
+!{width: 30%}commit.PNG!
+# anschliessend einen "pull request":https://github.com/metasfresh/metasfresh/pulls von "homebeaver/metasfresh" zu "metasfresh/metasfresh" erstellt
+# ob der patch/"pull request" in das metasfresh-repo aufgenommen wird hängt von metas ab
+# PS: metas hat diesen pull abgelehnt
+
+links:
+* "rules of git commit message":http://chris.beams.io/posts/git-commit/#seven-rules
+* "about-pull-requests":https://help.github.com/articles/about-pull-requests/
