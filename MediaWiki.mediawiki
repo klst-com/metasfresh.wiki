@@ -1,0 +1,26 @@
+= Mylyn =
+* der Wiki-editor unterstützt [http://de.wikipedia.org/wiki/Markdown Markdown (*.md)] nicht, mit *.mediawiki kein Problem. Siehe [http://wiki.eclipse.org/Mylyn_FAQ#What_wiki_markup_languages_does_WikiText_support.3F What wiki markup languages does WikiText support?]
+
+andere Auszeichnungssprachen:
+
+{| class="wikitable" border="1" cellpadding="5" style="margin:0 1em 0 0; border:1px #AAA solid; border-collapse:collapse; empty-cells:show;"
+|- style="background:silver;" 
+! unterstützte Markup                                        !! File association !! ext in Bitbucket !! ext in Github
+|-
+| Confluence                                                 || *.confluence     || -                || -
+|-
+| [http://de.wikipedia.org/wiki/Creole_%28Markup%29 Creole] [http://wiki.apache.org/spamassassin/HelpOnCreoleSyntax Syntax] || *.creole [http://wiki.eclipse.org/Mylyn/WikiText/Creole]         || *.wiki || *.creole
+|-
+| [http://de.wikipedia.org/wiki/Markdown Markdown]           || *.Markdown , *.md , *.mdtext           || *.md || *.md
+|-
+| MediaWiki                                                  || *.mediawiki      || - || *.???
+|-
+| [http://de.wikipedia.org/wiki/Textile Textile] <p>Syntax: [http://redcloth.org/hobix.com/textile/ redcloth.org] [http://redcloth.org/textile 2]           || *.textile || *.textile || *.textile
+|-
+| TracWiki                                                   || *.tracwiki || -
+|-
+| TWiki                                                      || *.twiki || -
+|-
+|}
+
+[[images/adempiere-ort.PNG | PNG-Ansicht ]]
