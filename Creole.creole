@@ -6,12 +6,22 @@
 
 == h3 ==
 
-****Bold****
+**Bold**
 
-////Italic////
+//Italic//
 
-{{{{{{Code}}}}}}
+{{{Code}}}
 
+{{{
+#!sql
+SELECT c.isactive,c.name,c.countrycode,u.countrycode,u.countryname
+  FROM c_country c
+  FULL JOIN unece.iso_countrycode u ON c.countrycode=u.countrycode
+WHERE c.countrycode IS NULL 
+   OR u.countrycode IS NULL
+   OR c.name<>u.countryname
+ORDER BY 2
+}}}
 
 ----
 
