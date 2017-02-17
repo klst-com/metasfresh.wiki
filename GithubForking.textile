@@ -1,0 +1,16 @@
+h1. LOCAL fork 
+
+* wir haben nur lesenden Zugriff auf "metasfresh github repo":https://github.com/metasfresh/metasfresh
+* tatsächlich sind fast alle "contributors":https://github.com/metasfresh/metasfresh/graphs/contributors metas Mitarbeiter (aus de oder ro)
+* wenn ich also lokal eine Kopie/clone des metasfresh repo mache, dann darf ich zwar ein checkout/pull machen, aber *kein push*
+!{width: 50%}https://camo.githubusercontent.com/d4de2fdb747fec0d3dc67b1640f37c12f3786f5b/687474703a2f2f6a6c6f72642e75732f6769742d69742f6173736574732f696d67732f72656d6f7465732e706e67!
+
+* ergo kann ich keine von mir comittete Änderungen einspielen
+
+h1. forking Strategie
+
+* mit den REMOTE "Github fork klst-com/metasfresh":https://github.com/klst-com/metasfresh, das ich ebenfalls lokal clonen kann, lässt sich das commit-Problem umgehen
+* denn ich habe als owner *schreibenden Zugriff* auf den REMOTE fork 
+!{width: 50%}https://camo.githubusercontent.com/fdf3ca7dc54cce834c2ee25a245d6e0bec66efb9/687474703a2f2f6a6c6f72642e75732f6769742d69742f6173736574732f696d67732f636c6f6e652e706e67!
+
+"link: fork-and-clone-an-open-source-repository":https://github.com/Rafase282/My-FreeCodeCamp-Code/wiki/Lesson-Save-your-Code-Revisions-Forever-with-Git#fork-and-clone-an-open-source-repository
