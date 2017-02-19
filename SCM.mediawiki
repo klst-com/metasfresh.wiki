@@ -1,0 +1,22 @@
+= Softwarekonfigurationsmanagement =
+zum [http://de.wikipedia.org/wiki/Softwarekonfigurationsmanagement Softwarekonfigurationsmanagement (SCM)] gehört die Versionsverwaltung von Ergebnissen, Quellen und Dokumenten, Change-Management und Änderungsverfolgung, [http://de.wikipedia.org/wiki/Erstellungsprozess Build] und Deployment.
+* Integration in [[Eclipse/IDE]]
+
+== Versionsverwaltung ==
+Es gibt viele [http://de.wikipedia.org/wiki/Versionsverwaltung VCSe (Version Control System)]. Neben lokalen Systemen ([http://de.wikipedia.org/wiki/SCCS Unix-SCCS]) und den klassischen zentralen Systemen ([http://www.cvshome.org/ CVS] und [http://subversion.apache.org/ Apache Subversion]) gibt es auch verteilte DVCSe (Distributed Version Control System). Einen guten Einblick bietet der folgende Artikel [http://www.heise.de/developer/artikel/Die-neue-Freiheit-bei-der-Versionskontrolle-1224755.html]
+
+=== zentrale VCS ===
+[[Bild:Zentraler VCS server.png‎|thumb|zentrale VCS]]
+Das Sourcecode-Repository befindet sich auf einem zentralen Server. 
+* CVS
+* CMVC, basiert auf SCCS und wurde bei uns lange eingesetzt 
+* SVN http://subversion.klst.com/svn
+
+=== verteilte Systeme DVCS ===
+[[Bild:DVCS.png|thumb|verteilte Versionsverwaltung]] 
+Neuere Systeme zur Versionsverwaltung sind verteilt. Es gibt keinen eindeutigen Server mit dem Sourcecode-Repository. Bekannte DVCS-Vertreiter sind Mercurial hg, Git und Bazaar.  
+* [[SCM:Hg]] 
+** UI: [[SCM:TortoiseHg]]
+** plugin: [[Eclipse/MercurialHG]]
+** Extension: [[SCM:Hg:hgsubversion]]
+* [[SCM:Git]]
