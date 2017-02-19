@@ -9,6 +9,8 @@ Anatomie eines 3-tier Systems [[adempiere]]
 
 ![jogging-skeleton.gif](http://www.biologicnr.com/wp-content/uploads/jogging-skeleton.gif)
 
+![](https://i2.wp.com/isowalking.com/wp-content/uploads/2016/07/REGULAR-WALKING-ANIMATION-x-480.gif)
+
 ![](http://www.healthnwellnessblog.com/files/hip-monbility-exercises.jpg)
 
 ![](https://media.giphy.com/media/LYV3xhdtQbJ9m/giphy.gif)
