@@ -1,6 +1,6 @@
 ![Anatomie](http://www.vitamindmangel.net/wp-content/uploads/vitd3_abbau1.jpg)
 
-Anatomie eines 3-tiere Systems
+Anatomie eines 3-tier Systems [[adempiere]]
 * die Db ist das Skelett
 * die Innereien, Muskeln, etc ist ein Application Server
 * Außen sieht man dir Haut, eine GUI 
