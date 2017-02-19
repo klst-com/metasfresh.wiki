@@ -6,3 +6,6 @@ Anatomie eines 3-tier Systems [[adempiere]]
 * Außen sieht man dir Haut, eine GUI 
 
 ![Skelett](http://koerper.gesunderwelt.de/images/der_koerper/skelett.jpg)
+
+![jogging-skeleton.gif](http://www.biologicnr.com/wp-content/uploads/jogging-skeleton.gif)
+
