@@ -9,3 +9,4 @@ Anatomie eines 3-tier Systems [[adempiere]]
 
 ![jogging-skeleton.gif](http://www.biologicnr.com/wp-content/uploads/jogging-skeleton.gif)
 
+![](https://media.giphy.com/media/LYV3xhdtQbJ9m/giphy.gif)
