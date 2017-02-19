@@ -2,7 +2,7 @@
 
 Anatomie eines 3-tier Systems [[adempiere]]
 * die Db ist das Skelett
-* die Innereien, Muskeln, etc ist ein Application Server
+* die Innereien, Muskeln, etc ist ein Application Server http://docs.metasfresh.org/howto_collection/Wie_sieht_die_Architektur_aus.html
 * Außen sieht man dir Haut, eine GUI 
 
 ![Skelett](http://koerper.gesunderwelt.de/images/der_koerper/skelett.jpg)
