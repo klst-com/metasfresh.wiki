@@ -4,3 +4,5 @@ Anatomie eines 3-tiere Systems
 * die Db ist das Skelett
 * die Innereien, Muskeln, etc ist ein Application Server
 * Außen sieht man dir Haut, eine GUI 
+
+![Skelett](http://koerper.gesunderwelt.de/images/der_koerper/skelett.jpg)
