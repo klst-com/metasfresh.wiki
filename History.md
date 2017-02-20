@@ -1,0 +1,4 @@
+Compiere wurde 1999 von Jörg Janke, einem früheren Oracle-Mitarbeiter als erstes erfolgreiches Open Source ERP-System gegründet. Weitere Informationen finden sich unter www.compiere.com
+
+ADempiere entstand 2006 durch einen sog. „Fork“, eine Abspaltung, aus Compiere. Die Diskussionen, die im Vorfeld zu der Abspaltung führten, können unter http://www.adempiere.com/What_does_ADempiere_mean, abgerufen am 08.05.2011 nachgelesen werden.
+
