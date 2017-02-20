@@ -2,3 +2,8 @@ Compiere wurde 1999 von Jörg Janke, einem früheren Oracle-Mitarbeiter als erst
 
 ADempiere entstand 2006 durch einen sog. „Fork“, eine Abspaltung, aus Compiere. Die Diskussionen, die im Vorfeld zu der Abspaltung führten, können unter http://www.adempiere.com/What_does_ADempiere_mean, abgerufen am 08.05.2011 nachgelesen werden.
 
+http://content.grin.com/document/v210935.pdf
+http://www.grin.com/de/e-book/210935/ausgewaehlte-probleme-des-internationalen-projektmanagments-beim-open-source
+
+Nach Streitigkeiten über domain-Rechte hat sich aus adempiere Anfang 2012 das Projekt idempire abgespalten 
+http://red1.org/adempiere/viewtopic.php
