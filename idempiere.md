@@ -1,0 +1,1 @@
+http://www.chuckboecking.com/idempiere-review/
