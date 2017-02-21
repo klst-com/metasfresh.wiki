@@ -9,6 +9,7 @@ http://www.grin.com/de/e-book/210935/ausgewaehlte-probleme-des-internationalen-p
 
 Nach Streitigkeiten über domain-Rechte hat sich aus adempiere Anfang 2012 das Projekt idempire abgespalten 
 http://red1.org/adempiere/viewtopic.php
+Die Zukunft von ADempiere heißt iDempiere. Im Sommer 2012 gibt es das Release IDEMPIERE 1.0. Ende Oktober erscheint die Helloween-Version 1.0a. iDempiere entsteht aus einem branch von Adempiere361.
 
 Adempiere:3.5.4a erschien 2009-09-16 und kann immer noch als
 ADempiere Release
