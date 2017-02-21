@@ -12,6 +12,4 @@ http://red1.org/adempiere/viewtopic.php
 
 Adempiere:3.5.4a erschien 2009-09-16 und kann immer noch als
 ADempiere Release
-heruntergeladen werden.
-
-Es ist die letzte gemeinsame Release von Adempiere, Idempiere und Metasfresh
+heruntergeladen werden. Es ist die letzte gemeinsame Release von Adempiere, Idempiere und Metasfresh
