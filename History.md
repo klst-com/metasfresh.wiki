@@ -9,3 +9,9 @@ http://www.grin.com/de/e-book/210935/ausgewaehlte-probleme-des-internationalen-p
 
 Nach Streitigkeiten über domain-Rechte hat sich aus adempiere Anfang 2012 das Projekt idempire abgespalten 
 http://red1.org/adempiere/viewtopic.php
+
+Adempiere:3.5.4a erschien 2009-09-16 und kann immer noch als
+ADempiere Release
+heruntergeladen werden.
+
+Es ist die letzte gemeinsame Release von Adempiere, Idempiere und Metasfresh
