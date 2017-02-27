@@ -2,11 +2,15 @@
 
 [ERP](https://de.wikipedia.org/wiki/Enterprise-Resource-Planning)-Systeme sind fast alle wie der [grosse Bruder mit den 3 Buchstaben](https://de.wikipedia.org/wiki/SAP_ERP) als [verteilte 3-tier Systeme](https://de.wikipedia.org/wiki/Schichtenarchitektur#Drei-Schichten-Architekturen_bei_verteilten_Systemen) aufgebaut
 
-[[UI|Präsentationsschicht]]
-* Außen sieht man die Haut, eine Präsentationsschicht
+# Außen sieht man die Haut, eine [[Präsentationsschicht (UI)|UI]]
+es gibt zwei [GUI](https://de.wikipedia.org/wiki/Grafische_Benutzeroberfl%C3%A4che)s
+* swingClient , http://blog.maruskin.eu/2009/06/sap-gui-visual-designs.html
+* webui , https://de.wikipedia.org/wiki/Liste_von_Webframeworks
 
-** swingClient , http://blog.maruskin.eu/2009/06/sap-gui-visual-designs.html
-** webui , https://de.wikipedia.org/wiki/Liste_von_Webframeworks
+# das Fleisch bildet ein Application Server http://docs.metasfresh.org/howto_collection/Wie_sieht_die_Architektur_aus.html
+
+# eine Datenbank ist das Skelett
+
 
 Anatomie eines 3-tier Systems [[adempiere]]
 * die Db ist das Skelett
