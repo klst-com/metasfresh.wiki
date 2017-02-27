@@ -7,9 +7,9 @@ es gibt zwei [GUI](https://de.wikipedia.org/wiki/Grafische_Benutzeroberfl%C3%A4c
 * swingClient basiert auf dem [Java-Swing-Toolkit](https://de.wikipedia.org/wiki/Swing_(Java)) und unterscheidet sich vom Design kaum von [adempiere bzw. idempiere](http://wiki.idempiere.org/de/Clienten_ausw%C3%A4hlen)
 * webui , https://de.wikipedia.org/wiki/Liste_von_Webframeworks
 
-Einen guten Überblick über die [Geschichte der frog](http://blog.maruskin.eu/2007/01/short-history-of-sap-gui.html)-[GUI](https://de.wikipedia.org/wiki/SAP_GUI) findet man [hier]( http://blog.maruskin.eu/2009/06/sap-gui-visual-designs.html).
+Einen guten Überblick über die [Geschichte der frog](http://blog.maruskin.eu/2007/01/short-history-of-sap-gui.html)-[ERP-GUI](https://de.wikipedia.org/wiki/SAP_GUI) findet man [hier]( http://blog.maruskin.eu/2009/06/sap-gui-visual-designs.html).
 
-# das Fleisch bildet ein Application Server http://docs.metasfresh.org/howto_collection/Wie_sieht_die_Architektur_aus.html
+# das Fleisch bildet im Kern ein [Application Server](http://docs.metasfresh.org/howto_collection/Wie_sieht_die_Architektur_aus.html)
 
 # eine Datenbank ist das Skelett
 
