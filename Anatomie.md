@@ -1,5 +1,10 @@
 ![Anatomie](http://www.vitamindmangel.net/wp-content/uploads/vitd3_abbau1.jpg)
 
+[ERP](https://de.wikipedia.org/wiki/Enterprise-Resource-Planning)-Systeme sind fast alle wie der [grosse Bruder mit den 3 Buchstaben](https://de.wikipedia.org/wiki/SAP_ERP) als [verteilte 3-tier Systeme](https://de.wikipedia.org/wiki/Schichtenarchitektur#Drei-Schichten-Architekturen_bei_verteilten_Systemen) aufgebaut
+* Außen sieht man die Haut, eine Präsentationsschicht
+** swingClient , http://blog.maruskin.eu/2009/06/sap-gui-visual-designs.html
+** webui , https://de.wikipedia.org/wiki/Liste_von_Webframeworks
+
 Anatomie eines 3-tier Systems [[adempiere]]
 * die Db ist das Skelett
 * die Innereien, Muskeln, etc ist ein Application Server http://docs.metasfresh.org/howto_collection/Wie_sieht_die_Architektur_aus.html
