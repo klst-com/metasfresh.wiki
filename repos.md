@@ -7,6 +7,6 @@ Das Hauptrepo mit ca 70 eclipse Projekten ist
 Vor Kurzem ( https://github.com/metasfresh/metasfresh/issues/1028 ) wurde daraus ein kleiner Teil ausgegliedert, das als "distributable" bezeichnet wird:
 * https://github.com/metasfresh/metasfresh-dist.git
 
-Zum Entwickeln benötigt man ausserdem
+Zum Entwickeln in eclipse benötigt man ausserdem
 * https://github.com/metasfresh/metasfresh-parent.git
 * https://github.com/metasfresh/metasfresh-eclipse-config.git
