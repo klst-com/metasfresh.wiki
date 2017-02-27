@@ -10,3 +10,7 @@ Vor Kurzem ( https://github.com/metasfresh/metasfresh/issues/1028 ) wurde daraus
 Zum Entwickeln in eclipse benötigt man ausserdem
 * https://github.com/metasfresh/metasfresh-parent.git
 * https://github.com/metasfresh/metasfresh-eclipse-config.git
+
+Für das webui gibt es separate repos
+* https://github.com/metasfresh/metasfresh-webui.git
+* https://github.com/metasfresh/metasfresh-webui-frontend.git
