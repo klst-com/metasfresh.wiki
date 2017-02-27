@@ -9,11 +9,12 @@ in metasfresh gibt es zwei [GUI](https://de.wikipedia.org/wiki/Grafische_Benutze
 
 Einen guten Überblick über die [Geschichte der frog](http://blog.maruskin.eu/2007/01/short-history-of-sap-gui.html)-[ERP-GUI](https://de.wikipedia.org/wiki/SAP_GUI) findet man [hier]( http://blog.maruskin.eu/2009/06/sap-gui-visual-designs.html).
 
-# das Fleisch bildet im Kern ein [Application Server](http://docs.metasfresh.org/howto_collection/Wie_sieht_die_Architektur_aus.html)
-
-# eine Datenbank ist das Skelett
+# Das Fleisch bildet im Kern ein [Application Server](http://docs.metasfresh.org/howto_collection/Wie_sieht_die_Architektur_aus.html)
 
 ![metasfresh_architecture](http://docs.metasfresh.org/images/metasfresh_architecture.png)
+
+# Eine Datenbank ist das Skelett
+
 
 
 Anatomie eines 3-tier Systems [[adempiere]]
