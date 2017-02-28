@@ -3,7 +3,7 @@
 Markdown
  is a way to style text on 
 the web. You control the display of 
-the document; formaing words as 
+the document; formatting words as 
 bold or italic, adding images, and 
 creating lists are just a few of the 
 things we can do with Markdown. 
@@ -77,9 +77,16 @@ an additional set of useful features,
 many of which make it easier to work 
 with content on GitHub.com.
 
-##USERNAME @MENTIONS
+##USERNAME @homebeaver
 Typing an @ symbol, followed by a username, will 
 notif y that person to come and view the comment. 
 This is called an “@mention”, because you’re 
 mentioning the individual. You can also @mention 
 teams within an organization.
+
+##ISSUE REFERENCES
+Any number that refers to an Issue or Pull Request 
+will be automatically converted into a link.
+#1
+defunkt#1
+defunkt/github-flavored-markdown#1
