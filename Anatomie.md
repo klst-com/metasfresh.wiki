@@ -2,9 +2,6 @@ Anatomie | Software Architetktur
 -------- | -------------
 ![Anatomie](http://www.vitamindmangel.net/wp-content/uploads/vitd3_abbau1.jpg) | [[images/Bcab4_PT_image002.gif]]
 
-
-![Anatomie](http://www.vitamindmangel.net/wp-content/uploads/vitd3_abbau1.jpg) [[images/Bcab4_PT_image002.gif]]
-
 [ERP](https://de.wikipedia.org/wiki/Enterprise-Resource-Planning)-Systeme sind fast alle wie der [grosse Bruder mit den 3 Buchstaben](https://de.wikipedia.org/wiki/SAP_ERP) als [verteilte 3-tier Systeme](https://de.wikipedia.org/wiki/Schichtenarchitektur#Drei-Schichten-Architekturen_bei_verteilten_Systemen) aufgebaut.
 In der Softwaretechnik wird die Anatomie auch als [Architetktur](http://docs.metasfresh.org/howto_collection/EN/metasfresh_architecture.html) bezeichet.
 
