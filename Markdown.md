@@ -88,10 +88,48 @@ teams within an organization.
 Any number that refers to an Issue or Pull Request 
 will be automatically converted into a link.
 
-#1
+ #1
 
 defunkt#1
 
 defunkt/github-flavored-markdown#1
 
-/metasfresh/metasfresh-dist/#1
+##TASK LISTS
+- [x] @mentions, #refs, [links](), 
+**formatting**, and <del>tags</del> 
+supported
+- [x] list syntax required (any 
+unordered or ordered list supported)
+- [x] this is a complete item
+- [ ] this is an incomplete item
+
+##FENCED CODE BLOCKS
+Markdown cover ts text with four leading spaces 
+into a code block; with GFM you can wrap your code 
+with  ``` ``` ```  to create a code block without the 
+leading spaces. Add an optional language identifier 
+and your code with get syntax highlighting.
+
+```javascript
+function test() {
+ console.log("look ma`, no spaces");
+}
+```
+
+##TABLES
+You can create tables by assembling a list of 
+words and dividing them with hyphens - (for the first row), and then separating each 
+column with a pipe |:
+
+First Header | Second Header
+------------ | -------------
+Content cell 1 | Content cell 2
+Content column 1 | Content column 2
+
+##EMOJI
+To see a list of every image we support, check out
+www.emoji-cheat-sheet.com
+
+GitHub supports emoji!
+:+1: :sparkles: :camel: :tada: 
+:rocket: :metal: :octocat: 
