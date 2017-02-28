@@ -87,6 +87,11 @@ teams within an organization.
 ##ISSUE REFERENCES
 Any number that refers to an Issue or Pull Request 
 will be automatically converted into a link.
+
 #1
+
 defunkt#1
+
 defunkt/github-flavored-markdown#1
+
+/metasfresh/metasfresh-dist/#1
