@@ -14,3 +14,6 @@ Zum Entwickeln in eclipse benötigt man ausserdem
 Für das webui gibt es separate repos
 * https://github.com/metasfresh/metasfresh-webui.git
 * https://github.com/metasfresh/metasfresh-webui-frontend.git
+
+Links:
+* [Get the code](http://docs.metasfresh.org/developers_collection/en/getting_started_clone_en.html)
