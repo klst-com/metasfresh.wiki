@@ -11,3 +11,4 @@ Zumächst versuche ich die patch Liste hier zu führen (bis es ein besseres Verf
 1. [[Declined]] : Nutzung von openTRANS api im metasfresh-Umfeld 
 1. [[Declined]]+stale : [RUN_metasfresh.bat als Alternative zu 1](https://github.com/metasfresh/metasfresh/pull/953)
 1. [[Contributes]] : [swingUI: provide lib-dirs to access user jars and dlls at runtime](https://github.com/metasfresh/metasfresh/issues/695) - Nachfolger von 4 aber in repo metasfresh-dist
+1. add /.metadata and /.recommenders to .gitignore
